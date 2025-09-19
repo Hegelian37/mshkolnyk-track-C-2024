@@ -1,0 +1,32 @@
+window {
+    background-color: #2E3440; /* Фон головного вікна */
+    color: #D8DEE9; /* Колір тексту */
+}
+
+#chat_display {
+    background-color: #3B4252; /* Колір фону для області повідомлень */
+    color: #ECEFF4; /* Колір тексту */
+}
+
+#message_entry {
+    background-color: #4C566A; /* Колір фону для поля введення */
+    color: #ECEFF4; /* Колір тексту */
+    border-radius: 6px; /* Закруглені кути */
+}
+
+button {
+    background-color: #5E81AC; /* Колір кнопки */
+    color: #ECEFF4; /* Колір тексту кнопки */
+    border-radius: 5px; /* Закруглені кути */
+}
+
+label {
+    color: #ECEFF4; /* Колір тексту для міток */
+}
+
+/* Добавлены стили для кнопок-смайликов */
+#emoji_button {
+    border-radius: 15px; /* Закругляем углы, чтобы кнопка выглядела как круг */
+    background-color: transparent; /* Прозрачный фон */
+    padding: 2px; /* Уменьшаем отступы внутри кнопки */
+}

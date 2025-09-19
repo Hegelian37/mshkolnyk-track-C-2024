@@ -1,0 +1,22 @@
+I have remembered about libraries and learned their true nature. I have learned to create custom libraries through combining a set of functions via a makefile.
+
+Libraries are collections of pre-written code, functions, and routines that developers can reuse to perform common tasks without rewriting code. They simplify and optimise development.
+
+First, I have taken some old functions from the previous Track, and then proceeded from Utils to String to List - and then Memory. I have not properly worked with memory-related functions but free before, so they felt a bit tougher than the rest.
+
+By creating a program with a set of tests that require the functions from this library. During the work of this testing program, I have received data about the (un)successful results - and made corresponding cosmetic and practical fixes to the code.
+
+Only those local ones that are needed for the work of the task-integral ones. I haven't created custom "global" functions so as not to risk and not to create unnecessary confusion - if I see a heap of functions in the file, I know they all are related to the main file in question.
+
+Yep, they do. Yes, this is very convenient - you don't have to repeat yourself and tinker with local functions. It is extremely convenient and helpful - in fact, it is THE proper way to do the job.
+
+
+Greetings, Linked! I am a student of the Kharkiv Polytechnics and running in the Innovation Campus program, and this is my impromptu report on the first sprint of this Track.
+
+Creating a libmx.a library in the C language was an interesting learning experience for me. My goal was to build a custom static library, composed of utilities from previous projects and some new functions that were optionally divided into packs Utils, String, Memory, and List. Initially, I reused older functions, but memory management functions posed a tougher challenge, especially beyond the basic use of the `free()` function I am more used to. As I progressed, I relied on a Makefile to efficiently combine these functions, compile them all and create a number of object files that were used for creating the library itself. I preferred to divide some larger functions into a number of smaller isolated local functions, avoiding repeats to keep the global scope clean, even though it might turn out to ease the job after some tinkering.
+
+Testing was crucial to determine whether everything is going as planned; I designed a program to run tests, receiving feedback on both successful and problematic cases, which helped me to fine-tune the code. An example of such testing is on the provided screencaps of Ubuntu terminal.
+
+This experience prepared me for future challenges by teaching me the value of libraries and reusable code. I hope I won't look too weird with this first post here, so I'll invite everybody's thoughts on the matter.
+
+#InnovationCampusKhPI @Innovation Campus of NTU "KhPI"
